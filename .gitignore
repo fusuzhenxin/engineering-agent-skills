@@ -1,0 +1,30 @@
+# Agent installation output
+.agents/
+.claude/
+.cursor/
+.codex/
+.continue/
+.gemini/
+.windsurf/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Node and Python artifacts
+node_modules/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Build, coverage, and temporary output
+dist/
+build/
+coverage/
+.coverage
+*.log
+tmp/
+temp/

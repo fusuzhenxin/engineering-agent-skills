@@ -1,0 +1,4 @@
+interface:
+  display_name: "API Contract"
+  short_description: "Detect API breaks and migration needs"
+  default_prompt: "Use $api-contract to check this API change for compatibility."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "PR Gate"
+  short_description: "Assess change risk before merge"
+  default_prompt: "Use $pr-gate to review this change for merge readiness."

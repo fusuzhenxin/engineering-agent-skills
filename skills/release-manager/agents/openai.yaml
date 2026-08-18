@@ -1,0 +1,4 @@
+interface:
+  display_name: "Release Manager"
+  short_description: "Prepare a verified release checklist"
+  default_prompt: "Use $release-manager to prepare this repository for release."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "End-to-End QA"
+  short_description: "Verify critical user workflows end to end"
+  default_prompt: "Use $e2e-qa to verify the critical workflows for this change."
